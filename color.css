@@ -1,0 +1,12 @@
+body{
+    background-color: antiquewhite;
+}
+h1{
+    color: red; background-color: rgb(243, 167, 167); 
+}
+a{
+    color: green;background-color: lightgreen;
+}
+#p3{
+    color: aqua;
+}
